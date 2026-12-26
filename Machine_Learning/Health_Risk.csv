@@ -1,0 +1,201 @@
+Age,Blood_Pressure,Cholesterol_Level,Smoker,Exercise_Regularly,Target
+50,128,293,No,Yes,Has Disease
+61,126,174,Yes,No,Has Disease
+51,104,187,No,Yes,Healthy
+57,140,237,No,Yes,Healthy
+50,112,254,No,No,Has Disease
+31,121,169,Yes,Yes,Has Disease
+35,145,174,No,Yes,Has Disease
+29,119,168,No,Yes,Healthy
+48,109,192,Yes,No,Has Disease
+60,109,214,No,No,Healthy
+39,141,151,Yes,No,Has Disease
+36,108,288,No,No,Has Disease
+68,133,295,Yes,Yes,Has Disease
+47,109,190,No,No,Healthy
+63,137,233,Yes,No,Has Disease
+33,141,154,No,No,Has Disease
+39,129,264,No,Yes,Has Disease
+77,110,216,Yes,No,Has Disease
+28,122,163,No,No,Healthy
+28,129,201,No,No,Healthy
+56,105,163,Yes,No,Has Disease
+64,124,183,Yes,No,Has Disease
+29,109,262,No,Yes,Has Disease
+64,146,194,Yes,No,Has Disease
+39,110,245,No,No,Has Disease
+33,139,152,No,Yes,Healthy
+64,156,161,No,Yes,Has Disease
+43,132,197,Yes,Yes,Has Disease
+29,149,246,No,No,Has Disease
+37,111,167,No,No,Healthy
+46,156,158,Yes,No,Has Disease
+71,147,197,No,Yes,Has Disease
+53,156,212,No,No,Has Disease
+40,138,182,Yes,Yes,Has Disease
+63,129,289,No,Yes,Has Disease
+61,108,282,Yes,No,Has Disease
+31,159,293,No,Yes,Has Disease
+25,144,212,Yes,Yes,Has Disease
+76,134,152,No,Yes,Healthy
+74,107,208,No,Yes,Healthy
+74,142,169,Yes,Yes,Has Disease
+77,149,272,Yes,No,Has Disease
+60,159,235,No,No,Has Disease
+75,101,299,Yes,Yes,Has Disease
+79,112,292,Yes,Yes,Has Disease
+71,149,239,Yes,No,Has Disease
+29,131,273,Yes,No,Has Disease
+64,147,199,No,Yes,Has Disease
+55,103,207,No,Yes,Healthy
+33,120,221,No,Yes,Healthy
+35,137,282,Yes,Yes,Has Disease
+71,130,222,Yes,Yes,Has Disease
+50,143,188,No,No,Has Disease
+26,113,209,No,No,Healthy
+51,131,296,No,No,Has Disease
+37,106,281,No,Yes,Has Disease
+31,126,205,No,Yes,Healthy
+80,157,277,Yes,No,Has Disease
+61,119,288,No,Yes,Has Disease
+27,102,255,No,Yes,Has Disease
+67,149,236,Yes,No,Has Disease
+68,126,275,Yes,No,Has Disease
+47,147,262,No,Yes,Has Disease
+59,104,258,Yes,No,Has Disease
+47,125,253,Yes,Yes,Has Disease
+77,141,232,No,No,Has Disease
+76,121,209,No,Yes,Healthy
+59,137,275,Yes,Yes,Has Disease
+51,153,282,Yes,Yes,Has Disease
+74,115,276,Yes,No,Has Disease
+58,139,185,No,No,Healthy
+64,125,231,No,No,Healthy
+74,110,233,Yes,Yes,Has Disease
+78,144,192,Yes,No,Has Disease
+79,149,228,No,No,Has Disease
+58,157,282,Yes,Yes,Has Disease
+49,122,215,Yes,Yes,Has Disease
+80,134,151,No,No,Healthy
+75,138,287,Yes,Yes,Has Disease
+74,103,280,Yes,No,Has Disease
+48,122,164,No,No,Healthy
+27,125,271,No,No,Has Disease
+71,122,172,Yes,No,Has Disease
+59,111,276,No,Yes,Has Disease
+28,149,159,Yes,No,Has Disease
+43,145,282,Yes,No,Has Disease
+32,146,209,No,Yes,Has Disease
+51,158,260,Yes,Yes,Has Disease
+39,102,196,Yes,No,Has Disease
+41,127,200,Yes,No,Has Disease
+78,106,287,Yes,Yes,Has Disease
+52,112,264,Yes,Yes,Has Disease
+40,148,262,Yes,Yes,Has Disease
+29,140,213,Yes,Yes,Has Disease
+37,103,208,No,Yes,Healthy
+37,146,160,Yes,No,Has Disease
+39,135,268,Yes,No,Has Disease
+56,103,164,Yes,Yes,Has Disease
+36,105,255,Yes,Yes,Has Disease
+74,118,203,No,No,Healthy
+46,114,159,No,Yes,Healthy
+34,115,274,Yes,No,Has Disease
+61,156,236,No,Yes,Has Disease
+33,157,283,No,No,Has Disease
+45,138,218,Yes,No,Has Disease
+68,151,194,No,Yes,Has Disease
+31,112,226,No,Yes,Healthy
+32,105,228,No,No,Healthy
+75,148,215,Yes,Yes,Has Disease
+52,133,173,No,No,Healthy
+54,107,255,No,Yes,Has Disease
+80,109,261,No,No,Has Disease
+41,125,221,Yes,Yes,Has Disease
+73,128,270,No,No,Has Disease
+29,133,298,Yes,No,Has Disease
+57,154,253,Yes,Yes,Has Disease
+38,137,231,Yes,Yes,Has Disease
+53,141,172,Yes,Yes,Has Disease
+56,151,299,No,Yes,Has Disease
+30,129,190,Yes,No,Has Disease
+40,134,177,No,Yes,Healthy
+36,130,298,Yes,Yes,Has Disease
+77,142,238,No,Yes,Has Disease
+65,112,186,Yes,No,Has Disease
+57,131,275,Yes,No,Has Disease
+39,151,195,Yes,No,Has Disease
+46,107,281,Yes,No,Has Disease
+77,124,300,No,No,Has Disease
+66,126,212,No,No,Healthy
+40,103,222,No,Yes,Healthy
+55,160,277,No,Yes,Has Disease
+67,149,228,No,No,Has Disease
+59,131,186,No,Yes,Healthy
+33,140,178,No,No,Healthy
+40,120,284,No,Yes,Has Disease
+25,100,217,No,Yes,Healthy
+34,108,252,Yes,Yes,Has Disease
+65,126,263,Yes,Yes,Has Disease
+26,151,226,Yes,Yes,Has Disease
+47,154,175,Yes,Yes,Has Disease
+63,135,169,No,No,Healthy
+80,151,253,Yes,Yes,Has Disease
+29,131,168,Yes,No,Has Disease
+27,135,244,No,Yes,Has Disease
+35,103,299,Yes,Yes,Has Disease
+73,160,216,No,Yes,Has Disease
+77,150,226,Yes,Yes,Has Disease
+70,103,284,No,No,Has Disease
+62,104,170,No,Yes,Healthy
+44,143,281,No,Yes,Has Disease
+72,131,198,Yes,Yes,Has Disease
+63,147,247,No,No,Has Disease
+46,157,233,Yes,Yes,Has Disease
+57,122,177,No,No,Healthy
+41,140,209,No,No,Healthy
+30,107,248,Yes,Yes,Has Disease
+78,135,281,Yes,Yes,Has Disease
+62,102,181,Yes,Yes,Has Disease
+33,134,192,No,Yes,Healthy
+68,109,229,Yes,Yes,Has Disease
+60,107,296,No,Yes,Has Disease
+80,142,234,Yes,Yes,Has Disease
+43,153,235,Yes,Yes,Has Disease
+62,142,183,No,Yes,Has Disease
+72,139,293,No,Yes,Has Disease
+30,120,294,No,Yes,Has Disease
+44,108,182,Yes,Yes,Has Disease
+25,114,203,Yes,Yes,Has Disease
+75,154,217,Yes,No,Has Disease
+67,132,210,Yes,No,Has Disease
+64,140,220,Yes,No,Has Disease
+49,122,291,Yes,Yes,Has Disease
+40,150,274,No,Yes,Has Disease
+45,138,190,Yes,Yes,Has Disease
+54,156,280,No,Yes,Has Disease
+25,155,204,No,Yes,Has Disease
+51,103,177,No,Yes,Healthy
+42,124,269,Yes,Yes,Has Disease
+35,139,219,No,Yes,Healthy
+49,112,170,Yes,No,Has Disease
+58,130,166,Yes,Yes,Has Disease
+62,123,277,Yes,Yes,Has Disease
+42,116,286,Yes,Yes,Has Disease
+35,106,296,No,No,Has Disease
+49,144,214,Yes,Yes,Has Disease
+45,130,201,No,No,Healthy
+70,156,275,No,Yes,Has Disease
+63,138,225,Yes,Yes,Has Disease
+61,158,221,No,Yes,Has Disease
+44,159,288,Yes,Yes,Has Disease
+78,104,164,No,No,Healthy
+26,137,200,No,Yes,Healthy
+64,106,258,Yes,Yes,Has Disease
+79,130,239,Yes,Yes,Has Disease
+34,108,267,No,Yes,Has Disease
+26,108,237,Yes,Yes,Has Disease
+69,103,161,No,Yes,Healthy
+46,131,224,Yes,No,Has Disease
+76,155,292,Yes,Yes,Has Disease
+57,134,194,Yes,No,Has Disease

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>House Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h2>House Price Prediction</h2>
+
+        <form method="POST">
+            <input type="number" name="size" placeholder="Enter size (m²)" required>
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if price %}
+            <h3>Predicted Price: {{ price }} EGP</h3>
+        {% endif %}
+    </div>
+
+</body>
+</html>

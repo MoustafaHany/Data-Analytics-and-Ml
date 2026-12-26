@@ -1,0 +1,201 @@
+Age,Education_Level,Interest_in_Politics,Employment_Status,Voted_Last_Time,Target
+43,College,High,Student,Yes,Will Vote
+48,High School,Medium,Student,No,Will Not Vote
+38,College,High,Employed,No,Will Vote
+55,Graduate,Low,Employed,No,Will Vote
+35,Graduate,High,Unemployed,No,Will Vote
+23,Graduate,High,Unemployed,No,Will Not Vote
+45,College,High,Unemployed,No,Will Vote
+37,Graduate,Low,Unemployed,No,Will Vote
+30,Graduate,High,Student,Yes,Will Not Vote
+51,High School,Medium,Unemployed,Yes,Will Vote
+30,Graduate,High,Employed,Yes,Will Not Vote
+47,College,Medium,Student,Yes,Will Vote
+22,High School,Low,Unemployed,Yes,Will Not Vote
+27,High School,Low,Unemployed,Yes,Will Not Vote
+42,College,High,Unemployed,Yes,Will Vote
+40,College,High,Unemployed,Yes,Will Vote
+63,Graduate,High,Unemployed,Yes,Will Vote
+37,Graduate,Medium,Employed,No,Will Vote
+52,High School,Medium,Employed,Yes,Will Vote
+60,High School,High,Unemployed,No,Will Vote
+23,College,High,Student,Yes,Will Not Vote
+18,Graduate,High,Unemployed,No,Will Not Vote
+21,College,High,Employed,Yes,Will Not Vote
+68,High School,Medium,Student,Yes,Will Vote
+77,High School,Medium,Employed,No,Will Not Vote
+79,High School,High,Student,No,Will Vote
+37,High School,High,Employed,Yes,Will Vote
+75,High School,High,Student,No,Will Vote
+65,High School,Low,Unemployed,Yes,Will Vote
+72,College,Medium,Student,No,Will Vote
+58,College,High,Unemployed,Yes,Will Vote
+27,High School,High,Student,Yes,Will Not Vote
+29,College,Low,Unemployed,No,Will Not Vote
+48,College,High,Unemployed,Yes,Will Vote
+80,High School,Medium,Employed,No,Will Not Vote
+19,High School,High,Employed,Yes,Will Not Vote
+54,High School,High,Student,Yes,Will Vote
+43,Graduate,Medium,Unemployed,Yes,Will Vote
+32,College,High,Employed,No,Will Vote
+20,College,Medium,Student,No,Will Not Vote
+46,High School,Low,Student,No,Will Not Vote
+54,Graduate,Medium,Student,Yes,Will Vote
+76,Graduate,Medium,Student,Yes,Will Vote
+28,Graduate,High,Employed,No,Will Not Vote
+22,High School,High,Student,Yes,Will Not Vote
+80,College,Medium,Unemployed,Yes,Will Vote
+65,College,High,Student,Yes,Will Vote
+69,High School,Medium,Student,No,Will Not Vote
+65,College,Medium,Student,No,Will Vote
+30,Graduate,Low,Unemployed,Yes,Will Not Vote
+57,High School,Medium,Employed,No,Will Not Vote
+72,College,Low,Unemployed,Yes,Will Vote
+25,High School,High,Student,Yes,Will Not Vote
+42,High School,Low,Employed,No,Will Not Vote
+39,Graduate,High,Employed,No,Will Vote
+48,High School,High,Unemployed,Yes,Will Vote
+34,College,High,Student,Yes,Will Vote
+80,Graduate,High,Employed,No,Will Vote
+38,High School,High,Student,No,Will Vote
+30,High School,Medium,Student,No,Will Not Vote
+40,College,Medium,Student,No,Will Vote
+40,High School,Medium,Employed,No,Will Not Vote
+77,College,Medium,Student,No,Will Vote
+37,Graduate,Low,Employed,No,Will Vote
+32,High School,High,Unemployed,Yes,Will Vote
+63,High School,Medium,Student,No,Will Not Vote
+59,High School,High,Student,No,Will Vote
+61,High School,High,Student,Yes,Will Vote
+54,Graduate,Medium,Unemployed,Yes,Will Vote
+78,Graduate,Low,Student,Yes,Will Vote
+26,College,High,Employed,Yes,Will Not Vote
+66,High School,Low,Employed,No,Will Not Vote
+75,College,High,Student,No,Will Vote
+72,College,High,Student,Yes,Will Vote
+76,Graduate,High,Student,Yes,Will Vote
+45,High School,Low,Employed,No,Will Not Vote
+39,Graduate,Low,Employed,No,Will Vote
+72,College,Medium,Unemployed,Yes,Will Vote
+73,High School,Low,Unemployed,No,Will Not Vote
+21,College,Medium,Student,No,Will Not Vote
+67,College,High,Unemployed,No,Will Vote
+57,Graduate,High,Unemployed,Yes,Will Vote
+59,Graduate,Low,Unemployed,No,Will Vote
+42,High School,High,Unemployed,Yes,Will Vote
+28,College,Low,Employed,No,Will Not Vote
+80,Graduate,Low,Unemployed,No,Will Vote
+77,College,High,Employed,Yes,Will Vote
+74,Graduate,Low,Unemployed,Yes,Will Vote
+79,Graduate,High,Employed,Yes,Will Vote
+54,College,Medium,Employed,Yes,Will Vote
+66,College,High,Student,Yes,Will Vote
+29,College,Low,Employed,Yes,Will Not Vote
+72,High School,High,Student,Yes,Will Vote
+42,Graduate,High,Unemployed,Yes,Will Vote
+54,College,High,Employed,Yes,Will Vote
+78,College,Low,Student,Yes,Will Vote
+64,High School,High,Employed,No,Will Vote
+72,College,Medium,Employed,No,Will Vote
+60,College,Medium,Student,No,Will Vote
+28,High School,Low,Unemployed,No,Will Not Vote
+45,Graduate,Low,Unemployed,No,Will Vote
+71,High School,Medium,Employed,No,Will Not Vote
+39,College,Medium,Employed,No,Will Vote
+57,High School,Medium,Student,Yes,Will Vote
+40,High School,Low,Unemployed,No,Will Not Vote
+35,High School,Medium,Employed,Yes,Will Vote
+48,High School,High,Employed,Yes,Will Vote
+69,High School,Medium,Unemployed,No,Will Not Vote
+36,College,Medium,Student,No,Will Vote
+63,High School,Low,Unemployed,Yes,Will Vote
+35,High School,High,Employed,No,Will Vote
+46,High School,Medium,Unemployed,No,Will Not Vote
+55,College,Medium,Student,Yes,Will Vote
+38,Graduate,High,Student,No,Will Vote
+42,Graduate,Medium,Employed,Yes,Will Vote
+27,High School,High,Employed,Yes,Will Not Vote
+33,High School,High,Employed,Yes,Will Vote
+24,High School,High,Student,Yes,Will Not Vote
+76,Graduate,High,Employed,No,Will Vote
+30,Graduate,Low,Unemployed,Yes,Will Not Vote
+69,College,High,Unemployed,Yes,Will Vote
+39,College,Medium,Unemployed,Yes,Will Vote
+61,High School,Medium,Employed,Yes,Will Vote
+63,High School,Medium,Student,Yes,Will Vote
+71,High School,Medium,Employed,No,Will Not Vote
+73,College,High,Unemployed,Yes,Will Vote
+78,Graduate,Low,Employed,No,Will Vote
+20,Graduate,High,Employed,No,Will Not Vote
+44,Graduate,Low,Unemployed,No,Will Vote
+71,Graduate,High,Employed,Yes,Will Vote
+26,High School,High,Employed,Yes,Will Not Vote
+24,College,High,Unemployed,Yes,Will Not Vote
+48,High School,Low,Student,No,Will Not Vote
+55,High School,High,Student,Yes,Will Vote
+65,High School,High,Unemployed,Yes,Will Vote
+65,Graduate,High,Unemployed,No,Will Vote
+29,Graduate,Medium,Unemployed,Yes,Will Not Vote
+67,Graduate,Low,Unemployed,No,Will Vote
+25,Graduate,High,Unemployed,No,Will Not Vote
+74,College,Low,Student,No,Will Vote
+35,Graduate,Low,Unemployed,Yes,Will Vote
+76,High School,Medium,Employed,No,Will Not Vote
+67,College,Medium,Student,No,Will Vote
+42,College,High,Unemployed,No,Will Vote
+53,Graduate,Medium,Unemployed,No,Will Vote
+33,Graduate,High,Unemployed,No,Will Vote
+38,Graduate,High,Unemployed,Yes,Will Vote
+77,High School,Low,Unemployed,No,Will Not Vote
+48,College,Medium,Unemployed,Yes,Will Vote
+59,High School,Low,Employed,Yes,Will Vote
+49,High School,High,Employed,Yes,Will Vote
+37,Graduate,Low,Employed,Yes,Will Vote
+41,Graduate,Low,Unemployed,No,Will Vote
+21,College,Medium,Student,No,Will Not Vote
+54,College,High,Student,No,Will Vote
+21,College,High,Unemployed,Yes,Will Not Vote
+72,College,Medium,Student,No,Will Vote
+37,Graduate,Medium,Unemployed,No,Will Vote
+80,College,Medium,Student,No,Will Vote
+26,High School,Medium,Employed,No,Will Not Vote
+32,College,Low,Employed,Yes,Will Vote
+69,Graduate,Low,Unemployed,Yes,Will Vote
+20,Graduate,High,Student,Yes,Will Not Vote
+66,High School,Medium,Student,Yes,Will Vote
+67,College,Low,Student,No,Will Vote
+44,Graduate,Low,Student,No,Will Vote
+63,Graduate,Medium,Student,No,Will Vote
+52,College,Medium,Student,Yes,Will Vote
+22,High School,Medium,Student,No,Will Not Vote
+33,High School,Low,Student,Yes,Will Vote
+41,Graduate,High,Unemployed,No,Will Vote
+63,College,Low,Student,No,Will Vote
+19,College,Medium,Employed,Yes,Will Not Vote
+57,Graduate,High,Employed,Yes,Will Vote
+56,College,Medium,Student,No,Will Vote
+19,High School,High,Employed,Yes,Will Not Vote
+78,High School,High,Student,No,Will Vote
+77,Graduate,High,Employed,No,Will Vote
+41,Graduate,Low,Employed,Yes,Will Vote
+38,Graduate,Low,Employed,No,Will Vote
+69,College,High,Unemployed,Yes,Will Vote
+52,High School,High,Unemployed,No,Will Vote
+63,Graduate,High,Unemployed,No,Will Vote
+31,Graduate,High,Student,No,Will Vote
+34,College,Low,Unemployed,No,Will Vote
+35,Graduate,Low,Student,Yes,Will Vote
+60,College,Medium,Employed,Yes,Will Vote
+23,College,Medium,Employed,Yes,Will Not Vote
+36,Graduate,Low,Unemployed,No,Will Vote
+45,High School,Low,Unemployed,Yes,Will Vote
+69,High School,Medium,Student,No,Will Not Vote
+32,High School,Low,Unemployed,No,Will Not Vote
+54,College,High,Unemployed,No,Will Vote
+55,High School,High,Employed,Yes,Will Vote
+58,High School,Medium,Unemployed,Yes,Will Vote
+78,Graduate,Low,Employed,No,Will Vote
+25,College,Medium,Employed,Yes,Will Not Vote
+22,College,Low,Student,Yes,Will Not Vote
+72,College,Medium,Student,Yes,Will Vote
+68,High School,Low,Unemployed,No,Will Not Vote
